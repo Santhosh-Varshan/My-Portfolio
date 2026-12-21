@@ -191,6 +191,91 @@
   }
 }
 
+    
+/* SKILLS SECTION */
+
+.skills-section {
+  padding: 90px 0;
+}
+
+.skills-section .section-head {
+  margin-bottom: 35px;
+}
+
+.skills-section .section-head p {
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 22px;
+}
+
+.skill-card {
+  background: var(--panel);
+  border: 1px solid rgba(112, 214, 197, 0.13);
+  border-radius: 18px;
+  padding: 28px;
+  transition: all 0.3s ease;
+}
+
+.skill-card:hover {
+  transform: translateY(-7px);
+  border-color: var(--accent);
+  background: var(--panel2);
+}
+
+.skill-icon {
+  width: 52px;
+  height: 52px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  background: rgba(112, 214, 197, 0.12);
+  color: var(--accent);
+  font-size: 18px;
+  font-weight: 800;
+  margin-bottom: 22px;
+}
+
+.skill-card h3 {
+  color: var(--text);
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.skill-card p {
+  color: var(--muted);
+  line-height: 1.7;
+  font-size: 14px;
+  margin-bottom: 20px;
+}
+
+.skill-tag {
+  display: inline-block;
+  color: var(--accent);
+  background: rgba(112, 214, 197, 0.09);
+  padding: 7px 12px;
+  border-radius: 20px;
+  font-size: 11px;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 768px) {
+  .skills-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-section {
+    padding: 60px 0;
+  }
+}
+
+
   </style>
 </head>
 <body>
@@ -258,6 +343,45 @@
     </div>
   </section>
 
+  
+<section id="skills" class="skills-section">
+  <div class="wrap">
+
+    <div class="section-head">
+      <div class="eyebrow">What I Know</div>
+      <h2>My Skills</h2>
+      <p>Technologies and tools I am learning and working with.</p>
+    </div>
+
+    <div class="skills-grid">
+
+      <div class="skill-card">
+        <div class="skill-icon">C</div>
+        <h3>C Programming</h3>
+        <p>Understanding programming fundamentals,
+        logic building and problem solving.</p>
+        <span class="skill-tag">Programming Language</span>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">DB</div>
+        <h3>MongoDB</h3>
+        <p>Learning NoSQL databases, document
+        storage and database management.</p>
+        <span class="skill-tag">Database</span>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon">MS</div>
+        <h3>MS Office</h3>
+        <p>Working with Microsoft Word,
+        Excel and PowerPoint.</p>
+        <span class="skill-tag">Productivity Tools</span>
+      </div>
+
+    </div>
+  </div>
+</section>
   
 
 <section id="places">
