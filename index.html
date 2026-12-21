@@ -203,11 +203,19 @@
       z-index: 0;
       opacity: .72;
     }
-    .site-header, main, footer, .back-top {
+    main, footer, .back-top {
       position: relative;
       z-index: 1;
     }
-    .site-header { position: sticky; top: 0; }
+    /* Keep the sticky navigation above the snowfall and page content. */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(9, 9, 9, .92);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
     @media (max-width: 700px) {
       #snowCanvas { opacity: .9; }
     }
